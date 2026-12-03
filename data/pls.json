@@ -218473,7 +218473,63 @@
    ],
    "sales": 41610396,
    "zuxuan": "z6"
+  },
+  {
+   "numbers": [
+    "9",
+    "2",
+    "5"
+   ],
+   "issue": "26322",
+   "date": "2026-12-02",
+   "prizes": [
+    {
+     "level": 1,
+     "money": 1040,
+     "count": 10564
+    },
+    {
+     "level": 2,
+     "money": 346,
+     "count": 0
+    },
+    {
+     "level": 3,
+     "money": 173,
+     "count": 54027
+    }
+   ],
+   "sales": 42122288,
+   "zuxuan": "z6"
+  },
+  {
+   "numbers": [
+    "5",
+    "2",
+    "7"
+   ],
+   "issue": "26323",
+   "date": "2026-12-03",
+   "prizes": [
+    {
+     "level": 1,
+     "money": 1040,
+     "count": 19089
+    },
+    {
+     "level": 2,
+     "money": 346,
+     "count": 0
+    },
+    {
+     "level": 3,
+     "money": 173,
+     "count": 66813
+    }
+   ],
+   "sales": 40584542,
+   "zuxuan": "z6"
   }
  ],
- "updated_at": "2026-12-02 20:40:23"
+ "updated_at": "2026-12-04 00:51:10"
 }
