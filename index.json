@@ -1,7 +1,7 @@
 {
  "name": "china-lottery-caipiao-data",
  "description": "Chinese lottery draw history: numbers, prize tiers, sales, pool. JSON, daily-updated.",
- "updated_at": "2026-12-29 07:57:14",
+ "updated_at": "2026-12-30 05:32:00",
  "latest_url": "https://raw.githubusercontent.com/terry2010/china-lottery-caipiao-data/main/latest.json",
  "types": [
   {
@@ -9,11 +9,11 @@
    "name": "双色球",
    "file": "data/ssq.json",
    "url": "https://raw.githubusercontent.com/terry2010/china-lottery-caipiao-data/main/data/ssq.json",
-   "draws": 3546,
+   "draws": 3547,
    "first_issue": "2003001",
    "first_date": "2003-02-23",
-   "latest_issue": "2026149",
-   "latest_date": "2026-12-27"
+   "latest_issue": "2026150",
+   "latest_date": "2026-12-29"
   },
   {
    "code": "dlt",
@@ -31,33 +31,33 @@
    "name": "福彩3D",
    "file": "data/sd.json",
    "url": "https://raw.githubusercontent.com/terry2010/china-lottery-caipiao-data/main/data/sd.json",
-   "draws": 7855,
+   "draws": 7856,
    "first_issue": "2004001",
    "first_date": "2004-10-18",
-   "latest_issue": "2026348",
-   "latest_date": "2026-12-28"
+   "latest_issue": "2026349",
+   "latest_date": "2026-12-29"
   },
   {
    "code": "pls",
    "name": "排列3",
    "file": "data/pls.json",
    "url": "https://raw.githubusercontent.com/terry2010/china-lottery-caipiao-data/main/data/pls.json",
-   "draws": 7823,
+   "draws": 7824,
    "first_issue": "04001",
    "first_date": "2004-11-14",
-   "latest_issue": "26348",
-   "latest_date": "2026-12-28"
+   "latest_issue": "26349",
+   "latest_date": "2026-12-29"
   },
   {
    "code": "plw",
    "name": "排列5",
    "file": "data/plw.json",
    "url": "https://raw.githubusercontent.com/terry2010/china-lottery-caipiao-data/main/data/plw.json",
-   "draws": 7821,
+   "draws": 7822,
    "first_issue": "04001",
    "first_date": "2004-11-14",
-   "latest_issue": "26348",
-   "latest_date": "2026-12-28"
+   "latest_issue": "26349",
+   "latest_date": "2026-12-29"
   },
   {
    "code": "qlc",
@@ -75,22 +75,22 @@
    "name": "快乐8",
    "file": "data/kl8.json",
    "url": "https://raw.githubusercontent.com/terry2010/china-lottery-caipiao-data/main/data/kl8.json",
-   "draws": 1792,
+   "draws": 1793,
    "first_issue": "2021313",
    "first_date": "2021-11-23",
-   "latest_issue": "2026348",
-   "latest_date": "2026-12-28"
+   "latest_issue": "2026349",
+   "latest_date": "2026-12-29"
   },
   {
    "code": "qxc",
    "name": "七星彩",
    "file": "data/qxc.json",
    "url": "https://raw.githubusercontent.com/terry2010/china-lottery-caipiao-data/main/data/qxc.json",
-   "draws": 3433,
+   "draws": 3434,
    "first_issue": "04101",
    "first_date": "2004-05-21",
-   "latest_issue": "26149",
-   "latest_date": "2026-12-27"
+   "latest_issue": "26150",
+   "latest_date": "2026-12-29"
   },
   {
    "code": "sfc",
@@ -108,22 +108,22 @@
    "name": "四场进球",
    "file": "data/jq4.json",
    "url": "https://raw.githubusercontent.com/terry2010/china-lottery-caipiao-data/main/data/jq4.json",
-   "draws": 3858,
+   "draws": 3859,
    "first_issue": "06001",
    "first_date": "2006-06-21",
-   "latest_issue": "26269",
-   "latest_date": "2026-12-27"
+   "latest_issue": "26270",
+   "latest_date": "2026-12-29"
   },
   {
    "code": "zc6",
    "name": "六场半全场",
    "file": "data/zc6.json",
    "url": "https://raw.githubusercontent.com/terry2010/china-lottery-caipiao-data/main/data/zc6.json",
-   "draws": 3667,
+   "draws": 3668,
    "first_issue": "06001",
    "first_date": "2006-06-14",
-   "latest_issue": "26262",
-   "latest_date": "2026-12-27"
+   "latest_issue": "26263",
+   "latest_date": "2026-12-29"
   }
  ]
 }
